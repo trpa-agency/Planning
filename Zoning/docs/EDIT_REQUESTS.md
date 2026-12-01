@@ -9,7 +9,7 @@ Live service checks below ran on 2026-11-23 against `Zoning/MapServer`, `Boundar
 | ID | Request | Status |
 |---|---|---|
 | E01 | Add use lists for 056, WCTAP_056, 055, WCTAP_055, 032B, and 035_SA1 | Done in `SDE.mtb-edits` 2026-11-24. Washoe lists via A04; Carson City lists via `packages/e01_carson_pas`. Not yet reconciled |
-| E02 | Split 048 Incline Village Tourist into Town Center and non-Town Center districts (first given as 045 by mistake) | Alyssa split the shape into WCTAP_048 and WCTAP_048_TC in `Misc edits Nov 2026` and added four rows (2026-12-01). The rest of the WCTAP_048_TC table: `scripts/e02_copy_use_table.py`, not yet run |
+| E02 | Split 048 Incline Village Tourist into Town Center and non-Town Center districts (first given as 045 by mistake) | Alyssa split the shape into WCTAP_048 and WCTAP_048_TC in `Misc edits Nov 2026` and added four rows (2026-12-01). Done in `SDE.mtb-edits` 2026-12-01: 82 use rows and 3 special designations copied to WCTAP_048_TC, ACRES set on both halves. Not yet posted |
 | E03 | Delete Crystal Bay Condominiums OBJECTID 842 without losing the use table for OBJECTID 405 | Done in `SDE.mtb-edits` 2026-11-23. Not yet reconciled |
 | E04 | Prefix Washoe County zoning IDs with WCTAP | Done in `SDE.mtb-edits` 2026-11-24: 36 districts, 1,340 use rows, and 66 special designation rows. Parcels follow on the next ETL run. Not yet reconciled |
 
@@ -69,6 +69,16 @@ Order on the server:
 2. Dry run `e02_copy_use_table.py`; check the four "Already in WCTAP_048_TC" lines and to_copy.csv. Write.
 3. Dry run `fix_district_geometry.py`. The four shape fixes should report already done; F34 should only recalculate ACRES on WCTAP_048 and WCTAP_048_TC. Write.
 4. Snapshot, then reconcile and post.
+
+Run 2026-12-01 from Mason's office machine on the network, not the server:
+
+- Snapshots of both versions, compared: Alyssa's edits since the Nov. 24 post were her 048 split (1 district added, the WCTAP_048 shape changed), the 4 rows she moved to WCTAP_048_TC with "(within Town Center)" dropped from their names, "(outside Town Center)" dropped from the WCTAP_048 names, densities and units on 14 rows we added in E01 and A04 (WCTAP_032B, WCTAP_035_SA1, WCTAP_055), two WCTAP_045 use names reworded, and 1 new WCTAP_032B row. Nothing conflicted with `mtb-edits`.
+- Reconciled `mtb-edits` with her version (by attribute, favor target, abort on conflicts, no post): no conflicts.
+- E02: 82 use rows and 3 special designations copied from WCTAP_048 to WCTAP_048_TC; her 4 rows kept as entered (Town Center densities 25 and 40). Rerun: nothing to copy.
+- ACRES: WCTAP_048 from 107.940 to 47.738, WCTAP_048_TC from blank to 60.917. No shapes changed.
+- Totals in `mtb-edits`: 284 districts, 11,117 use rows, 489 special designation rows.
+
+Left as drawn, Mason's call: WCTAP_048 still overlaps WCTAP_048_TC by 3,394 square meters (0.84 acres), all inside the Town Center layer's Incline Village Tourist feature, and 507 square meters of the pre-split district are in neither half. WCTAP_048_TC matches the Town Center layer within 5 square meters. The pre-split shape is saved in `data/reference/e02_048_presplit.gdb` (gitignored). Also noted: the multiple family dwelling names now vary ("4 units or less", "less than four units", "more than four units", "4 units or more").
 
 The 045 notes below are kept for the record. The 045 density question (15 vs. 25 units per acre) is moot.
 

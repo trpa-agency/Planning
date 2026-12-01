@@ -13,11 +13,7 @@ State on 2026-11-24: E01, E03, and E04, every table fix from the 2026-11-20 pack
 
 ## When Alyssa answers
 
-5. **E02, WCTAP_048_TC use table.** Alyssa answered 2026-12-01: the split was 048, not 045, and she made it herself (WCTAP_048 and WCTAP_048_TC) with four rows in the new table. On the server:
-    1. Reconcile `mtb-edits` with `Misc edits Nov 2026` (in favor of the target) to pull down her edits.
-    2. Dry run `python Zoning/scripts/e02_copy_use_table.py`. Expect 80 use rows and about 3 special designation rows to copy. Then write.
-    3. Dry run `python Zoning/scripts/fix_district_geometry.py`. Expect ACRES changes only on WCTAP_048 and WCTAP_048_TC. Then write.
-    4. Snapshot, then reconcile and post.
+5. **E02, WCTAP_048_TC use table.** Written in `mtb-edits` 2026-12-01 (82 use rows, 3 special designations, ACRES on both halves). Left to do: post `mtb-edits` into `Misc edits Nov 2026` in Pro (it's already reconciled; reconcile again first if Alyssa edited since 12:11), then tell Alyssa it's in. The 0.84-acre overlap between the two 048 halves was left as drawn; see EDIT_REQUESTS.md.
 6. **Her two small checks:** the PLAN_TYPE on the Carson City special designations, and the "units per State Park Lands" unit on East Shore employee housing. Ask Claude to reverse either one if she disagrees.
 
 ## After Alyssa posts to DEFAULT

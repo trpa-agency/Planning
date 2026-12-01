@@ -4,6 +4,7 @@
 
 - Alyssa reviewed her version and corrected E02: the split is 048 Incline Village Tourist, which she split into WCTAP_048 and WCTAP_048_TC with four rows in the new table.
 - Added `scripts/e02_copy_use_table.py` and the `e02` config section. It copies every WCTAP_048 use that WCTAP_048_TC lacks, plus WCTAP_048's special designations, in one session with count and repeat checks. Tested locally: 80 use rows and 3 designations copied, and a rerun changes nothing.
+- Ran from the office machine on the network: compared Alyssa's version with `mtb-edits`, reconciled `mtb-edits` (no conflicts), copied 82 use rows and 3 special designations to WCTAP_048_TC, and set ACRES on WCTAP_048 (47.738) and WCTAP_048_TC (60.917). `mtb-edits` now has 284 districts, 11,117 use rows, and 489 special designation rows. Not posted yet.
 
 ## 2026-11-24
 
