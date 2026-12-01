@@ -16,7 +16,7 @@ State on 2026-11-24: E01, E03, and E04, every table fix from the 2026-11-20 pack
 5. ~~E02, WCTAP_048_TC use table.~~ Done 2026-12-01: written in `mtb-edits` (82 use rows, 3 special designations, ACRES on both halves) and posted into `Misc edits Nov 2026`.
 5a. ~~F37, duplicate special designation 517 on WCTAP_034.~~ Deleted and posted 2026-12-01.
 5b. **F38, multiple family dwelling names.** Posted in `mtb-edits` 2026-12-01 at 13:39. Reconcile with `Misc edits Nov 2026` and post. Her version should stay at 11,112 use rows and 488 special designation rows.
-5c. **Ask Alyssa about the WCTAP_048 and WCTAP_048_TC tourist accommodation rows** edited 13:14 to 13:19 on 2026-12-01 (details in EDIT_REQUESTS.md). They look unfinished: densities cleared, names with trailing spaces, and the two districts no longer match. The 0.84-acre overlap between the two 048 halves was left as drawn; see EDIT_REQUESTS.md.
+5c. **Ask Alyssa about the WCTAP_048 and WCTAP_048_TC tourist accommodation rows** she edited 13:14 to 13:19 on 2026-12-01 (details in EDIT_REQUESTS.md). They look unfinished: densities cleared, names with trailing spaces, and the two districts no longer match. The 0.84-acre overlap between the two 048 halves was left as drawn; see EDIT_REQUESTS.md.
 6. **Her two small checks:** the PLAN_TYPE on the Carson City special designations, and the "units per State Park Lands" unit on East Shore employee housing. Ask Claude to reverse either one if she disagrees.
 
 ## After Alyssa posts to DEFAULT
