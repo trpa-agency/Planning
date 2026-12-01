@@ -125,6 +125,14 @@ e02:
   # target already has are skipped. She did not ask; set false if she says otherwise.
   copy_special_designation: true
 
+f37:
+  # Duplicate special designation on WCTAP_034 Crystal Bay, created 2026-11-20 23:51:47
+  # with the accidental 035 copy (E03). Found in Alyssa's version 2026-12-01.
+  table: special_designation
+  delete: {objectid: 517, globalid: "{8C4983BD-DBD6-4813-B50B-705544C75D00}"}
+  keep: {objectid: 441, globalid: "{AB2D107F-0BA0-46FB-A10B-D22DE1BE7340}"}
+  compare_fields: [ZONING_DESCRIPTION, PLAN_TYPE, SPECIAL_DESIGNATION, NOTES]
+
 f36:
   # Delete use rows where every field below is blank. In mtb-edits that is 58 rows added
   # on 2026-11-20 plus OBJECTID 12762 from DEFAULT (fix F22), 59 in all.
