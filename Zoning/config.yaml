@@ -111,6 +111,20 @@ geometry:
   recalc_acres: true
   acres_threshold: 0.001
 
+e02:
+  # Alyssa split WCTAP_048 Incline Village Tourist at the Town Center line and named the
+  # Town Center part WCTAP_048_TC (2026-12-01; her first note said 045 by mistake). She
+  # added four residential rows to WCTAP_048_TC; the rest of its table is every WCTAP_048
+  # use she did not already add. Matched on Use_Type.
+  source: WCTAP_048
+  target: WCTAP_048_TC
+  fields: [Category, Subcategory, Use_Type, Use_Status, Density, Unit, Notes]
+  expected_target_rows: 4     # stop if the target table does not have exactly this many rows
+  # Copy WCTAP_048's special designations (TDR receiving areas, preferred affordable
+  # housing) to WCTAP_048_TC, as E01 did for the 055 and 056 halves. Designations the
+  # target already has are skipped. She did not ask; set false if she says otherwise.
+  copy_special_designation: true
+
 f36:
   # Delete use rows where every field below is blank. In mtb-edits that is 58 rows added
   # on 2026-11-20 plus OBJECTID 12762 from DEFAULT (fix F22), 59 in all.

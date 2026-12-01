@@ -9,7 +9,7 @@ Live service checks below ran on 2026-11-23 against `Zoning/MapServer`, `Boundar
 | ID | Request | Status |
 |---|---|---|
 | E01 | Add use lists for 056, WCTAP_056, 055, WCTAP_055, 032B, and 035_SA1 | Done in `SDE.mtb-edits` 2026-11-24. Washoe lists via A04; Carson City lists via `packages/e01_carson_pas`. Not yet reconciled |
-| E02 | Split 045 Incline Village Commercial into Town Center and non-Town Center districts | On hold for Alyssa: what she meant, given 045 is entirely inside the Town Center |
+| E02 | Split 048 Incline Village Tourist into Town Center and non-Town Center districts (first given as 045 by mistake) | Alyssa split the shape into WCTAP_048 and WCTAP_048_TC in `Misc edits Nov 2026` and added four rows (2026-12-01). The rest of the WCTAP_048_TC table: `scripts/e02_copy_use_table.py`, not yet run |
 | E03 | Delete Crystal Bay Condominiums OBJECTID 842 without losing the use table for OBJECTID 405 | Done in `SDE.mtb-edits` 2026-11-23. Not yet reconciled |
 | E04 | Prefix Washoe County zoning IDs with WCTAP | Done in `SDE.mtb-edits` 2026-11-24: 36 districts, 1,340 use rows, and 66 special designation rows. Parcels follow on the next ETL run. Not yet reconciled |
 
@@ -50,7 +50,29 @@ Open points, kept for the record:
 - Which line to split on. `Boundaries/MapServer/10` Jurisdictions Combined looks like generalized Census county lines (section 3). Splitting zoning on a generalized line moves real parcels to the wrong side. Prefer the county line from parcel fabric or the official Carson City and Washoe boundary.
 - Special Designation has one row each for 055 and 056. Both halves probably need a copy.
 
-### E02: Split 045 into Town Center and non-Town Center
+### E02: Split 048 Incline Village Tourist (corrected 2026-12-01)
+
+Alyssa's reply on 2026-12-01: the district to split was 048 Incline Village Tourist, not 045. She:
+
+- split the polygon in `Misc edits Nov 2026` into WCTAP_048 and WCTAP_048_TC (the Town Center part)
+- added four residential rows to WCTAP_048_TC
+- left WCTAP_048's use table as is
+- added densities to some of the use tables we added (E01 and A04 rows); nothing for us to do
+
+What's left: WCTAP_048_TC should have every WCTAP_048 use except the four she added. `scripts/e02_copy_use_table.py` copies them, matching on Use_Type so her four rows stay as entered. It also copies WCTAP_048's special designations (TDR receiving areas and preferred affordable housing), as E01 did for the 055 and 056 halves; she didn't ask, so `e02.copy_special_designation` can turn that off. [Likely] the Town Center part carries the same designations.
+
+On the 2026-11-20 data, WCTAP_048 (then 048) has 84 use rows, each use listed once, so the script should copy 80. Tested locally on a split copy of the 2026-11-20 data: 80 use rows and 3 special designation rows copied (the 4th was an exact duplicate, removed in SDE by F24), and a rerun found nothing to copy. The guard stops if WCTAP_048_TC doesn't have exactly 4 rows.
+
+Order on the server:
+
+1. Reconcile `mtb-edits` with `Misc edits Nov 2026` (in favor of the target) to bring down her split, her four rows, and her density edits.
+2. Dry run `e02_copy_use_table.py`; check the four "Already in WCTAP_048_TC" lines and to_copy.csv. Write.
+3. Dry run `fix_district_geometry.py`. The four shape fixes should report already done; F34 should only recalculate ACRES on WCTAP_048 and WCTAP_048_TC. Write.
+4. Snapshot, then reconcile and post.
+
+The 045 notes below are kept for the record. The 045 density question (15 vs. 25 units per acre) is moot.
+
+### E02 original notes: Split 045 into Town Center and non-Town Center
 
 The current service carries Multiple Family Dwelling at 15 units per acre on 045 (Special Use) and 045_SA1 (Allowed). Alyssa wants 25 inside the Town Center and 15 outside.
 

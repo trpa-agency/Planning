@@ -13,7 +13,11 @@ State on 2026-11-24: E01, E03, and E04, every table fix from the 2026-11-20 pack
 
 ## When Alyssa answers
 
-5. **045 Incline Village Commercial (E02).** Either a density change on WCTAP_045 (15 to 25 units per acre) or a real split with a boundary she names. Ask Claude to build the package from her answer, check the Washoe code Article 220 entry first, and post it like E01.
+5. **E02, WCTAP_048_TC use table.** Alyssa answered 2026-12-01: the split was 048, not 045, and she made it herself (WCTAP_048 and WCTAP_048_TC) with four rows in the new table. On the server:
+    1. Reconcile `mtb-edits` with `Misc edits Nov 2026` (in favor of the target) to pull down her edits.
+    2. Dry run `python Zoning/scripts/e02_copy_use_table.py`. Expect 80 use rows and about 3 special designation rows to copy. Then write.
+    3. Dry run `python Zoning/scripts/fix_district_geometry.py`. Expect ACRES changes only on WCTAP_048 and WCTAP_048_TC. Then write.
+    4. Snapshot, then reconcile and post.
 6. **Her two small checks:** the PLAN_TYPE on the Carson City special designations, and the "units per State Park Lands" unit on East Shore employee housing. Ask Claude to reverse either one if she disagrees.
 
 ## After Alyssa posts to DEFAULT

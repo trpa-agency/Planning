@@ -1,5 +1,10 @@
 # Changelog
 
+## 2026-12-01
+
+- Alyssa reviewed her version and corrected E02: the split is 048 Incline Village Tourist, which she split into WCTAP_048 and WCTAP_048_TC with four rows in the new table.
+- Added `scripts/e02_copy_use_table.py` and the `e02` config section. It copies every WCTAP_048 use that WCTAP_048_TC lacks, plus WCTAP_048's special designations, in one session with count and repeat checks. Tested locally: 80 use rows and 3 designations copied, and a rerun changes nothing.
+
 ## 2026-11-24
 
 - Added the District CNEL table to replace the legacy noise layer `AGIS_TRPA/MapServer/82`: `data/reference/cnel_by_district.csv` (283 districts, with page citations), `scripts/cnel_build_table.py` (checks District coverage, writes review files and a review geodatabase, and creates and fills `SDE.District_CNEL`; dry run by default), a `cnel` section and dataset in `config.yaml`, and `docs/CNEL.md`. 33 districts change from the legacy layer; 9 carry legacy values and N01 to N08 are open. Tested on a file geodatabase copy; not run in SDE.
