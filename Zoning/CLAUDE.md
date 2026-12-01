@@ -14,7 +14,7 @@ Paths moved from the handoff bundle (section 14):
 - `snapshot_2026-11-20/` is now `data/raw/snapshot_2026-11-20/` (gitignored).
 - `prototype/` and `fix_package/` sit at the folder root, unchanged.
 
-Start here: `docs/NEXT_STEPS.md` is the current to-do list, in order. Staff edit requests are tracked in `docs/EDIT_REQUESTS.md` (E-series IDs), and `docs/REVIEW_2026-11-24.md` is the plain-language note for Alyssa.
+Start here: `docs/NEXT_STEPS.md` is the current to-do list, in order. Staff edit requests are tracked in `docs/EDIT_REQUESTS.md` (E-series IDs), `docs/REVIEW_2026-11-24.md` is the plain-language note for Alyssa, and `docs/UPDATE_2026-12-01.md` is the latest status update.
 
 Active work: Read it before any SDE edit. It sets the order: the WCTAP zoning ID rename (E04) runs last, because every fix in the package uses the old IDs.
 
