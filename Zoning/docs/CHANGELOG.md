@@ -8,7 +8,8 @@
 - Checked Alyssa's version after the post: identical to `mtb-edits` row for row, ACRES matches every shape, all 39 WCTAP districts are prefixed, and no blank, orphaned, or repeated keys. One duplicate found: special designation 517 on WCTAP_034, created with the accidental 035 copy on Nov. 20.
 - Added F37 and `scripts/f37_delete_duplicate_designation.py`. Deleted 517 in `mtb-edits` (489 to 488 rows), keeping 441. Posted the same day; Alyssa's version then matched `mtb-edits` on every field of every row.
 - Found 5 tourist accommodation rows deleted and 5 changed on WCTAP_048 and WCTAP_048_TC between 13:14 and 13:19, after the 13:03 check. Logged in `docs/EDIT_REQUESTS.md`; left alone pending Alyssa.
-- Added F38 (`packages/f38_mfd_names`): renamed 6 multiple family dwelling rows in WCTAP_032B, WCTAP_045, WCTAP_048, and WCTAP_048_TC to the Washoe code tiers, "four units or less" and "more than four units". Posted in `mtb-edits`. Not posted to Alyssa's version yet.
+- Added F38 (`packages/f38_mfd_names`): renamed 6 multiple family dwelling rows in WCTAP_032B, WCTAP_045, WCTAP_048, and WCTAP_048_TC to the Washoe code tiers, "four units or less" and "more than four units". Posted in `mtb-edits`, then into Alyssa's version.
+- Final check of Alyssa's version on 2026-12-01: identical to `mtb-edits` on every field of every row; 284 districts, 11,112 use rows, and 488 special designation rows; no repeated, blank, or orphaned keys; ACRES matches every shape; all 39 WCTAP districts prefixed. Remaining known items: PCAP_REC_HOMEWOOD has no use rows (R16), one blank use name (R03), one "See note" status (R01), and the 0.84-acre WCTAP_048 and WCTAP_048_TC overlap, left as drawn.
 
 ## 2026-11-24
 
