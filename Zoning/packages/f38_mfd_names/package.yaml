@@ -1,0 +1,7 @@
+# F38: one spelling for the multiple family dwelling tiers in WCTAP_032B, WCTAP_045,
+# WCTAP_048, and WCTAP_048_TC: 'four units or less' and 'more than four units', the
+# Washoe County code's tiers. Names only; status, density, unit, and notes unchanged.
+name: f38_mfd_names
+expected_counts:
+  permissible_uses: 11112
+  special_designation: 488

@@ -80,6 +80,12 @@ Run 2026-12-01 from Mason's office machine on the network, not the server:
 
 Left as drawn, Mason's call: WCTAP_048 still overlaps WCTAP_048_TC by 3,394 square meters (0.84 acres), all inside the Town Center layer's Incline Village Tourist feature, and 507 square meters of the pre-split district are in neither half. WCTAP_048_TC matches the Town Center layer within 5 square meters. The pre-split shape is saved in `data/reference/e02_048_presplit.gdb` (gitignored). Also noted: the multiple family dwelling names now vary ("4 units or less", "less than four units", "more than four units", "4 units or more").
 
+#### After the post, 2026-12-01 afternoon
+
+- F37: special designation 517 on WCTAP_034 deleted (a copy of 441 made with the 035 duplicate on Nov. 20). Posted; her version matched `mtb-edits` on every field afterward.
+- Tourist accommodation edits between 13:14 and 13:19 (editor shows as SDE, so the version it was made in can't be told from the data). On WCTAP_048, both "10% or more units with kitchens" time sharing rows were deleted, and the two "less than 10%" rows were renamed "Time Sharing (Hotel/Motel Design) " and "Time Sharing (Residential Design) " (with trailing spaces), with density and unit cleared. On WCTAP_048_TC, both "less than 10%" time sharing rows and the "10% or more" hotel row were deleted, the "less than 10%" hotel row was renamed "Hotel, Motel, and Other Transient Dwelling Units" (40 units per acre), and density and unit were cleared on the two "10% or more" time sharing rows. The two districts now differ and look mid-edit. Left alone; ask Alyssa.
+- F38: the multiple family dwelling tiers now read "four units or less" and "more than four units" everywhere they're split (6 rows renamed in WCTAP_032B, WCTAP_045, WCTAP_048, and WCTAP_048_TC). "Less than four units" left out four-unit projects and "4 units or more" overlapped the first tier; the Washoe code splits at four units or less and more than four units. 102 other districts use the plain name. Status, density, unit, and notes unchanged.
+
 The 045 notes below are kept for the record. The 045 density question (15 vs. 25 units per acre) is moot.
 
 ### E02 original notes: Split 045 into Town Center and non-Town Center
