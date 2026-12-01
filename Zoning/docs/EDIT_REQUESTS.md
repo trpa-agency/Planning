@@ -9,7 +9,7 @@ Live service checks below ran on 2026-11-23 against `Zoning/MapServer`, `Boundar
 | ID | Request | Status |
 |---|---|---|
 | E01 | Add use lists for 056, WCTAP_056, 055, WCTAP_055, 032B, and 035_SA1 | Done in `SDE.mtb-edits` 2026-11-24. Washoe lists via A04; Carson City lists via `packages/e01_carson_pas`. Not yet reconciled |
-| E02 | Split 048 Incline Village Tourist into Town Center and non-Town Center districts (first given as 045 by mistake) | Alyssa split the shape into WCTAP_048 and WCTAP_048_TC in `Misc edits Nov 2026` and added four rows (2026-12-01). Done in `SDE.mtb-edits` 2026-12-01: 82 use rows and 3 special designations copied to WCTAP_048_TC, ACRES set on both halves. Not yet posted |
+| E02 | Split 048 Incline Village Tourist into Town Center and non-Town Center districts (first given as 045 by mistake) | Alyssa split the shape into WCTAP_048 and WCTAP_048_TC in `Misc edits Nov 2026` and added four rows (2026-12-01). Done in `SDE.mtb-edits` 2026-12-01: 82 use rows and 3 special designations copied to WCTAP_048_TC, ACRES set on both halves. Posted into `Misc edits Nov 2026` the same day |
 | E03 | Delete Crystal Bay Condominiums OBJECTID 842 without losing the use table for OBJECTID 405 | Done in `SDE.mtb-edits` 2026-11-23. Not yet reconciled |
 | E04 | Prefix Washoe County zoning IDs with WCTAP | Done in `SDE.mtb-edits` 2026-11-24: 36 districts, 1,340 use rows, and 66 special designation rows. Parcels follow on the next ETL run. Not yet reconciled |
 
