@@ -21,6 +21,8 @@ State on 2026-11-24: E01, E03, and E04, every table fix from the 2026-11-20 pack
 
 ## After Alyssa posts to DEFAULT
 
+Posted 2026-12-01. The public Zoning service (layers 0, 6, and 7) shows every edit: 284 districts, 11,112 use rows, 488 special designation rows, all checks pass.
+
 7. **Run the parcel ETL** so `SDE.Parcel_Master` (also published as LocalPlan/MapServer/0) picks up the WCTAP_ IDs.
 8. **Snapshot DEFAULT and confirm.** Ask Claude: "snapshot DEFAULT and compare with mtb-edits". Then check that every Washoe parcel's ZONING_ID has a matching District and use rows.
 9. **Retest the apps** that join parcel zoning to the use table: LongRange `district-explorer.html` and `parcel-lookup.html`, and Permitting `zoning-lookup.html` and the parcel viewers. A quick scan found no hardcoded zoning IDs, but check the Washoe lookups in a browser.
