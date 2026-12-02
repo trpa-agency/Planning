@@ -11,6 +11,7 @@
 - Added F38 (`packages/f38_mfd_names`): renamed 6 multiple family dwelling rows in WCTAP_032B, WCTAP_045, WCTAP_048, and WCTAP_048_TC to the Washoe code tiers, "four units or less" and "more than four units". Posted in `mtb-edits`, then into Alyssa's version.
 - Final check of Alyssa's version on 2026-12-01: identical to `mtb-edits` on every field of every row; 284 districts, 11,112 use rows, and 488 special designation rows; no repeated, blank, or orphaned keys; ACRES matches every shape; all 39 WCTAP districts prefixed. Remaining known items: PCAP_REC_HOMEWOOD has no use rows (R16), one blank use name (R03), one "See note" status (R01), and the 0.84-acre WCTAP_048 and WCTAP_048_TC overlap, left as drawn.
 - Alyssa's version posted to DEFAULT on 2026-12-01. Checked the public `Zoning/MapServer` (layers 0, 6, and 7): 284 districts, 11,112 use rows, and 488 special designation rows, and all 39 edit checks pass (E01 to E04, F21, F23, F26 to F29 and F34 acres, F35 to F38, keys, and duplicates). The parcel layer waits on the parcel ETL.
+- Mason deleted the `mtb-edits` and `Misc edits Nov 2026` versions. `config.yaml` notes that its connection now points at a deleted version.
 
 ## 2026-11-24
 

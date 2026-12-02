@@ -11,8 +11,11 @@ sde:
   # For writes, this connection must point at the QA edit version. The snapshot logs
   # the connected version, so run it first to see the name.
   # Vector.sde points at DEFAULT. This copy points at the mtb-edits version.
+  # mtb-edits and Alyssa's "Misc edits Nov 2026" were posted to DEFAULT and deleted on
+  # 2026-12-01, so this connection no longer works. For new edits, create a version under
+  # DEFAULT, make a connection file for it, and set both lines below. Writes still refuse
+  # DEFAULT through protected_versions.
   connection: "F:/GIS/DB_CONNECT/Vector_mtb-edits.sde"
-  # Owner SDE, Protected, child of Alyssa's "Misc edits Nov 2026" (created 2026-11-23).
   edit_version: "SDE.mtb-edits"
   # Writes are refused when the connection points at any of these. A name without an
   # owner prefix matches that version under any owner.
