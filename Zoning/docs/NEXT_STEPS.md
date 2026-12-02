@@ -2,6 +2,8 @@
 
 What's left for Mason to do, with Claude Code in this repo. Work top to bottom. Last updated 2026-11-24.
 
+State on 2026-12-01: everything through item 5c is in DEFAULT and the public Zoning service. Next is the parcel ETL (item 7).
+
 State on 2026-11-24: E01, E03, and E04, every table fix from the 2026-11-20 package, F35, and F36 were made in `SDE.mtb-edits` and posted into Alyssa's `Misc edits Nov 2026`. The district shape fixes (F26 to F29, F34) were written in `mtb-edits` later that day and posted into Alyssa's version too. Nothing is in DEFAULT yet. Details are in [EDIT_REQUESTS.md](EDIT_REQUESTS.md).
 
 ## Now
